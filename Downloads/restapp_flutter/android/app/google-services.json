@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "937574224412",
+    "project_id": "tablee-app-perizat",
+    "storage_bucket": "tablee-app-perizat.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:937574224412:android:f6ab491c51a6228ec945d9",
+        "android_client_info": {
+          "package_name": "com.example.restapp_flutter"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "937574224412-45h6kaoc2g7f7agnt0odf28kksoc29rm.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCGaEl5Yv-aBTS_L8s0fe7X8vFqtCI4znQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "937574224412-45h6kaoc2g7f7agnt0odf28kksoc29rm.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
